@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style
+        name="Theme.Gaametiime.Start"
+        parent="@style/Theme.Pr7_shapovalova_pr24102">
+
+        <item name="android:windowSplashScreenBackground">
+            #F22E63
+        </item>
+
+        <item name="android:windowSplashScreenAnimatedIcon">
+            @drawable/logo_mark
+        </item>
+
+    </style>
+
+</resources>

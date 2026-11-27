@@ -11,7 +11,7 @@ android {
 
     defaultConfig {
         applicationId = "com.example.pr7_shapovalova_pr_24102"
-        minSdk = 36
+        minSdk = 34
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
